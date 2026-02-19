@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../services"
+		},
+		{
+			"path": "../models"
+		}
+	],
+	"settings": {}
+}
